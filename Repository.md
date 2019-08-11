@@ -15,4 +15,4 @@ A Moda repository is a json file on a webserver (or some sort of backend script 
     * **download**: download url (direct url, no redirects) _(string)_
     * **minecraft_versions**: supported Minecraft versions (todo: add wiki page) _(integer)_
 
-A repository index file is a copy of the repository json from the webserver, with one added key: `index_time` (long), the `System.currentTimeMillis` timestamp at which the repository was last indexed.
+A repository index file is a copy of the repository json from the webserver, with one added key: `index_time` (long), the `System.currentTimeMillis()` timestamp at which the repository was last indexed.
