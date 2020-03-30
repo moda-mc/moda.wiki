@@ -5,7 +5,7 @@ A Moda repository is a json file on a webserver (or some sort of backend script 
   * **name**: module name _(string)_
   * **description**: module description, for multiple lines use \n _(string)_
   * **author**: module author (can be comma separated string if multiple authors) _(string)_
-  * ( **source** ): link to source code must be a valid URL _(string)_
+  * ( **source** ): link to source code, must be a valid URL _(string)_
   * ( **website** ): link to website, must be a valid URL _(string)_
   * ( **auto_download** ): whether this module should be automatically downloaded. Defaults to false _(boolean)_
   * **versions**: available versions for this module _(array)_
